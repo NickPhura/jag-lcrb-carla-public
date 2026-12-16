@@ -63,7 +63,7 @@ Nothing. The `_dynamicsClient` field, constructor parameter, and `_dynamicsClien
 | Item | Resolution |
 |---|---|
 | `GetFolderName` in `GetLicencePDF` | Replaced with `await _dataverse.GetFolderNameAsync(entityName, entityId)` |
-| `Endorsement.ToHtml(_dynamicsClient)` × 2 in `GetLicencePDF` | `ToHtml` renamed to `ToHtmlAsync(IDataverseClient)` using `GetHoursOfSaleByEndorsementIdAsync` + `GetServiceAreasByEndorsementIdAsync`; callers updated to `await ... ToHtmlAsync(_dataverse)` |
+| `Endorsement.ToHtml(_dynamicsClient)` × 2 in `GetLicencePDF` | `ToHtml` renamed to `(IDataverseClient)` using `GetHoursOfSaleByEndorsementIdAsync` + `GetServiceAreasByEndorsementIdAsync`; callers updated to `await ... (_dataverse)` |
 
 ## Property name notes (DV entity → field used)
 
